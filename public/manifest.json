@@ -1,0 +1,16 @@
+{
+  "name": "WiFi Direct Transfer",
+  "short_name": "WiFi Transfer",
+  "description": "Fast and secure file transfer over WiFi using WebRTC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3259/3259161.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
